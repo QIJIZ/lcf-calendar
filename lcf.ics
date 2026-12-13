@@ -413,20 +413,20 @@ UID:lcf2027-group-000-202701191415@lcf-spring-2027
 DTSTAMP:20261213T114605Z
 DTSTART;TZID=Europe/London:20270119T141500
 DTEND;TZID=Europe/London:20270119T150000
-SUMMARY:【Group 1 待确认】Introduction to the LCF Library
+SUMMARY:[Group 1 - TBC] Introduction to the LCF Library
 LOCATION:LCF Library
-DESCRIPTION:Group 1: 14:15-15:00\nGroup 2: 15:00-15:45\n只去你所在组
- 的那一场\nTutor: Emlyon
+DESCRIPTION:Group 1: 14:15-15:00\nGroup 2: 15:00-15:45\nAttend only your gr
+ oup's session\nTutor: Emlyon
 END:VEVENT
 BEGIN:VEVENT
 UID:lcf2027-group-001-202701191500@lcf-spring-2027
 DTSTAMP:20261213T114605Z
 DTSTART;TZID=Europe/London:20270119T150000
 DTEND;TZID=Europe/London:20270119T154500
-SUMMARY:【Group 2 待确认】Introduction to the LCF Library
+SUMMARY:[Group 2 - TBC] Introduction to the LCF Library
 LOCATION:LCF Library
-DESCRIPTION:Group 1: 14:15-15:00\nGroup 2: 15:00-15:45\n只去你所在组
- 的那一场\nTutor: Emlyon
+DESCRIPTION:Group 1: 14:15-15:00\nGroup 2: 15:00-15:45\nAttend only your gr
+ oup's session\nTutor: Emlyon
 END:VEVENT
 BEGIN:VEVENT
 UID:lcf2027-group-002-202701261230@lcf-spring-2027
@@ -563,22 +563,22 @@ UID:lcf2027-group-017-202703171000@lcf-spring-2027
 DTSTAMP:20261213T114605Z
 DTSTART;TZID=Europe/London:20270317T100000
 DTEND;TZID=Europe/London:20270317T130000
-SUMMARY:【上午场·分组待定】Theoretical and Contemporary Fashion S
- tudies
+SUMMARY:[Morning session - group TBC] Theoretical and Contemporary Fashion 
+ Studies
 LOCATION:EB402\, LCF East Bank\, Stratford
-DESCRIPTION:CLASS 10 - Group Presentations\n上午场 10:00-13:00 / 下午
- 场 14:00-17:00\n只去你所在组的那一场\nTutor: Katherine Pogson
+DESCRIPTION:CLASS 10 - Group Presentations\nMorning 10:00-13:00 / Afternoon
+  14:00-17:00\nAttend only your group's session\nTutor: Katherine Pogson
 END:VEVENT
 BEGIN:VEVENT
 UID:lcf2027-group-018-202703171400@lcf-spring-2027
 DTSTAMP:20261213T114605Z
 DTSTART;TZID=Europe/London:20270317T140000
 DTEND;TZID=Europe/London:20270317T170000
-SUMMARY:【下午场·分组待定】Theoretical and Contemporary Fashion S
- tudies
+SUMMARY:[Afternoon session - group TBC] Theoretical and Contemporary Fashio
+ n Studies
 LOCATION:EB402\, LCF East Bank\, Stratford
-DESCRIPTION:CLASS 10 - Group Presentations\n上午场 10:00-13:00 / 下午
- 场 14:00-17:00\n只去你所在组的那一场\nTutor: Katherine Pogson
+DESCRIPTION:CLASS 10 - Group Presentations\nMorning 10:00-13:00 / Afternoon
+  14:00-17:00\nAttend only your group's session\nTutor: Katherine Pogson
 END:VEVENT
 BEGIN:VEVENT
 UID:lcf2027-group-019-202703191130@lcf-spring-2027

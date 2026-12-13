@@ -4,6 +4,7 @@ PRODID:-//LCF Spring 2027//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:LCF Spring 2027 (LtB 4b, VM 2a)
+X-WR-CALDESC:London the Brand group 4B, VM group 2a, brand project group Alexander McQueen 2
 X-WR-TIMEZONE:Europe/London
 X-APPLE-CALENDAR-COLOR:#8BD15A
 BEGIN:VTIMEZONE
